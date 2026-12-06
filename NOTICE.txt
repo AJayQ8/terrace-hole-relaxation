@@ -1,0 +1,20 @@
+Source materials and reuse
+
+The primary experiment is described by Julia G. Murphy, Jonathan G. Raybin,
+Genevieve E. Ansay and Steven J. Sibener, ACS Nano 17 (2023), 5644–5652.
+Article DOI 10.1021/acsnano.2c11672
+Video S1 DOI 10.1021/acsnano.2c11672.s002
+
+ACS Figshare distributes Video S1 under Creative Commons Attribution–
+NonCommercial 4.0 International. Material adapted from that recording, including
+the experimental tracings and masks where applicable, retains the source terms.
+Licence https://creativecommons.org/licenses/by-nc/4.0/
+The numerical forecasts, error estimates and plots are identified as products
+of the present analysis. The film measurements and the model outputs are
+distinguished in the accompanying data descriptions.
+
+The independent-film measurements are attributed to Grim et al., Coulon et al.,
+and Kim and Green in analysis/figure_data/independent_films.json.
+The corresponding published micrographs are available from the cited sources.
+
+Third-party software dependencies retain their own licences.

@@ -1,0 +1,27 @@
+{
+  "source_movie_sha256": "7b394db943d52a3be8b884711dc6a8ad8df57d06ec7774090087ed8f3384b07e",
+  "decoded_frames": 235,
+  "forecast_start_masks_checked": 49,
+  "reviewed_histories": 54,
+  "outcomes": {
+    "another merger": 29,
+    "movie end": 24,
+    "scan or overlay boundary": 1
+  },
+  "distinct_next_contacts": 25,
+  "histories_with_two_resolved_donors": 29,
+  "traced_outlines": 4959,
+  "shape_values": 17420,
+  "histories_with_full_measurement_series": 49,
+  "endpoint_shape_values": 432,
+  "largest_shape_difference": 2.653433028854124e-14,
+  "additional_timing_histories": 5,
+  "additional_timing_exposures_checked": 604,
+  "recontact_scores": {
+    "median_dent_loss_pct": 48.261674983610405,
+    "median_elongation_loss_pct": 6.741246451447591,
+    "dent_loss_exceeds_elongation_loss": 28,
+    "largest_discrepancy_in_fractional_loss_pct": 0.0
+  },
+  "scope": "Central saturation threshold. All 54 starting frames and seed pixels were supplied. Checked the five additional observed dent series used for the elapsed-time comparison."
+}

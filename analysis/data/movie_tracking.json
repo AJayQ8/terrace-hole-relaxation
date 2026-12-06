@@ -1,0 +1,2689 @@
+{
+  "schema_version": 1,
+  "saturation": 50,
+  "frame_count": 235,
+  "reference_inputs_sha256": {
+    "results/longitudinal_rounding/tracks_50.json": "cee11b86d7529aff0c708b6432579974ce6fb856f946a12dbf22a76dca415e4f",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/inventory.json": "86053fcb0741d60369374711f992cbccd91d492e3bde9f481092ed0bc8b7aba4",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/scores.json": "47acecab8b6ff5b2086bbeb354334e2d053ea0d260dc3225f56a6a9e1fa91053",
+    "data/masks/murphy_red_overlays.npz": "0c55c7e714b3e5cdf6a4e855a58d1d47ac7cc991a6e599234e573acb96266a2f"
+  },
+  "cases": {
+    "f108_p50_54": {
+      "start_frame": 110,
+      "seed_xy": [
+        438,
+        321
+      ],
+      "last_frame": 155,
+      "end_reason": "another merger",
+      "outline_series_sha256": "cc172187677cf211f669315db49a9d16d9ac8d61359222e0e88f392528a83b73",
+      "first_shape": {
+        "H": [
+          0.21178729996254497,
+          0.2060173711690656,
+          0.202404157536351
+        ],
+        "Q": 0.6953617965493777
+      },
+      "last_shape": {
+        "H": [
+          0.1234260879855199,
+          0.11516072171487246,
+          0.11008529138967116
+        ],
+        "Q": 0.6484857441147706
+      },
+      "next_contact": {
+        "frame": 156,
+        "child": {
+          "box_xyxy": [
+            401,
+            249,
+            479,
+            356
+          ],
+          "area_pixels": 3798,
+          "sha256": "9844ea0e27e9541df5cdb81a828ab96782c3f77f779a049d3b5a701ec75fbc01"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2644,
+            "outline": {
+              "box_xyxy": [
+                401,
+                289,
+                479,
+                356
+              ],
+              "area_pixels": 2697,
+              "sha256": "9d33cd19148bb6c21eeac852d746131f28f6928efb2087ff1c632adcf49e708b"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1131,
+            "outline": {
+              "box_xyxy": [
+                403,
+                249,
+                447,
+                285
+              ],
+              "area_pixels": 1172,
+              "sha256": "aaf57e7ec42c969a7aef758a055402249c74372eacce39aee3d018cfafd062bd"
+            }
+          }
+        ]
+      }
+    },
+    "f108_p63_64": {
+      "start_frame": 110,
+      "seed_xy": [
+        523,
+        400
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "3f5937af7fe35bd5450e4413246097e38068dad25cc12f40d1b8fd203f75efd8",
+      "first_shape": {
+        "H": [
+          0.28092316313253185,
+          0.27862975499690834,
+          0.27700079511642284
+        ],
+        "Q": 0.7217271009095484
+      },
+      "last_shape": {
+        "H": [
+          0.17673594011359295,
+          0.17256183246496648,
+          0.16974030496738235
+        ],
+        "Q": 0.6843512076680704
+      },
+      "next_contact": null
+    },
+    "f111_p70_69": {
+      "start_frame": 113,
+      "seed_xy": [
+        85,
+        428
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "f06d39a6dfd113b12f600a828205b5b190415d9bd8266e2eed580019b18ab1b6",
+      "first_shape": {
+        "H": [
+          0.25788326862358446,
+          0.24867371547833128,
+          0.24224983098699715
+        ],
+        "Q": 0.6553981968609539
+      },
+      "last_shape": {
+        "H": [
+          0.09415173940576116,
+          0.08698802019591978,
+          0.08166314808195774
+        ],
+        "Q": 0.6148243154667896
+      },
+      "next_contact": null
+    },
+    "f113_p24_32": {
+      "start_frame": 115,
+      "seed_xy": [
+        272,
+        224
+      ],
+      "last_frame": 196,
+      "end_reason": "another merger",
+      "outline_series_sha256": "027729c6e46856ffa08496d5e5e6ac907a2be8e45cb1e3a202181fba0f82233d",
+      "first_shape": {
+        "H": [
+          0.170796328815484,
+          0.16481524005279347,
+          0.1622680230188518
+        ],
+        "Q": 0.7636349869909486
+      },
+      "last_shape": {
+        "H": [
+          0.0914947380288933,
+          0.08527264457505701,
+          0.0813647741691933
+        ],
+        "Q": 0.7085173430589419
+      },
+      "next_contact": {
+        "frame": 197,
+        "child": {
+          "box_xyxy": [
+            228,
+            194,
+            373,
+            277
+          ],
+          "area_pixels": 5657,
+          "sha256": "51a878b48e5a78a9b978c2c6c06e2dcdbb59b36ccb92841458396ac24e3a46b8"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 3164,
+            "outline": {
+              "box_xyxy": [
+                229,
+                195,
+                313,
+                263
+              ],
+              "area_pixels": 3175,
+              "sha256": "95eb7344a4cec5d05b1055547380456a9ee9adc462a16ade76a1212e64a336d1"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 2368,
+            "outline": {
+              "box_xyxy": [
+                304,
+                219,
+                373,
+                276
+              ],
+              "area_pixels": 2383,
+              "sha256": "26e2ac513371468c9ef28047bcb645ff58e4c5c6dae435f08facf465ce3f4f05"
+            }
+          }
+        ]
+      }
+    },
+    "f116_p44_39": {
+      "start_frame": 118,
+      "seed_xy": [
+        509,
+        298
+      ],
+      "last_frame": 182,
+      "end_reason": "another merger",
+      "outline_series_sha256": "19bbd231e56c98b15ca037c1f91e1695f01f8530271be04234d7c56854610525",
+      "first_shape": {
+        "H": [
+          0.2571241790037464,
+          0.24821206881803803,
+          0.24270389190405728
+        ],
+        "Q": 0.6802384202637667
+      },
+      "last_shape": {
+        "H": [
+          0.15175490179313633,
+          0.14757326963457706,
+          0.144585644615278
+        ],
+        "Q": 0.6814298633703358
+      },
+      "next_contact": {
+        "frame": 183,
+        "child": {
+          "box_xyxy": [
+            401,
+            251,
+            547,
+            357
+          ],
+          "area_pixels": 6724,
+          "sha256": "b341a571c1aa71e3ebcdca2f93eab20b053ca26a8de3de7a624ab7fce8893bec"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2575,
+            "outline": {
+              "box_xyxy": [
+                481,
+                267,
+                547,
+                343
+              ],
+              "area_pixels": 2588,
+              "sha256": "dd54d9916bdce3116a818f49165ca21d6b0ef2c586bc88842e67c88886fe9719"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 4003,
+            "outline": {
+              "box_xyxy": [
+                401,
+                251,
+                479,
+                357
+              ],
+              "area_pixels": 4039,
+              "sha256": "bb59e2d95ff4b65ba4c0d6b68280e8294647ea3a21614086b0aa38b3f7c5573a"
+            }
+          }
+        ]
+      }
+    },
+    "f120_p67_74": {
+      "start_frame": 122,
+      "seed_xy": [
+        294,
+        442
+      ],
+      "last_frame": 156,
+      "end_reason": "another merger",
+      "outline_series_sha256": "1ef40f7ffe82f51973063701adfac022ccf254fd68c47e7f0720be2b5e4b5f94",
+      "first_shape": {
+        "H": [
+          0.17401811344618945,
+          0.16657811982847792,
+          0.16059753217247807
+        ],
+        "Q": 0.425110426360489
+      },
+      "last_shape": {
+        "H": [
+          0.1024401070429296,
+          0.09646107962489048,
+          0.0913019307364783
+        ],
+        "Q": 0.385072550683317
+      },
+      "next_contact": {
+        "frame": 157,
+        "child": {
+          "box_xyxy": [
+            252,
+            394,
+            389,
+            467
+          ],
+          "area_pixels": 4411,
+          "sha256": "62e9d9f61d76e4bf2e49763d27c1fbeea8179f01badd389480bd5a7d0c74e0f6"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2446,
+            "outline": {
+              "box_xyxy": [
+                253,
+                415,
+                323,
+                467
+              ],
+              "area_pixels": 2459,
+              "sha256": "2ddd88bc050fc490e9623d3b1e7f321845a18c4c926fafb011cf43cc0890659c"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1868,
+            "outline": {
+              "box_xyxy": [
+                321,
+                395,
+                389,
+                432
+              ],
+              "area_pixels": 1873,
+              "sha256": "a4f5c7d1f758738c88b33ce03c8d89d21b1fe00997d56610f4f113a6fe313d20"
+            }
+          }
+        ]
+      }
+    },
+    "f124_p12_14": {
+      "start_frame": 126,
+      "seed_xy": [
+        309,
+        145
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "dad20a573b5ecd82397dd6dd0ab515b027160a8f0443b8c61c2a4619b7133dbd",
+      "first_shape": {
+        "H": [
+          0.23400457359823756,
+          0.22790207248642058,
+          0.2241709991532016
+        ],
+        "Q": 0.7806942596763956
+      },
+      "last_shape": {
+        "H": [
+          0.14293182403080007,
+          0.13587146514247583,
+          0.1326614564560571
+        ],
+        "Q": 0.721374050641616
+      },
+      "next_contact": null
+    },
+    "f127_p54_59": {
+      "start_frame": 129,
+      "seed_xy": [
+        195,
+        377
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "4781efa4b5b094e9bd8d40013f41fe3eab561cb33b9cdecde70afbf9d55be18d",
+      "first_shape": {
+        "H": [
+          0.2131520385228135,
+          0.205362336984793,
+          0.20194699960110996
+        ],
+        "Q": 0.6344407295495871
+      },
+      "last_shape": {
+        "H": [
+          0.0720770714663348,
+          0.06340121347385363,
+          0.05774310939070271
+        ],
+        "Q": 0.5738797969504835
+      },
+      "next_contact": null
+    },
+    "f134_p26_42": {
+      "start_frame": 136,
+      "seed_xy": [
+        158,
+        267
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "79e545e5e3382d9ce76b5c859aeeb5e0298997a98b385b10274af53c25d4157a",
+      "first_shape": {
+        "H": [
+          0.2114159377858842,
+          0.20599776321008467,
+          0.2008703389946308
+        ],
+        "Q": 0.7330836874478472
+      },
+      "last_shape": {
+        "H": [
+          0.05620013226939413,
+          0.048445583291634176,
+          0.04349688951636055
+        ],
+        "Q": 0.6938931810040839
+      },
+      "next_contact": null
+    },
+    "f141_p35_32": {
+      "start_frame": 143,
+      "seed_xy": [
+        60,
+        272
+      ],
+      "last_frame": 222,
+      "end_reason": "another merger",
+      "outline_series_sha256": "0034046eb0d2c17633baf888b4cc49ae6507d897940b808b313fcd4d80279a3c",
+      "first_shape": {
+        "H": [
+          0.18053674158549715,
+          0.17452317199722722,
+          0.16966216472064288
+        ],
+        "Q": 0.7551066065652515
+      },
+      "last_shape": {
+        "H": [
+          0.08258127600179488,
+          0.07595740767567138,
+          0.07099850100697336
+        ],
+        "Q": 0.7369868462704832
+      },
+      "next_contact": {
+        "frame": 223,
+        "child": {
+          "box_xyxy": [
+            25,
+            197,
+            136,
+            321
+          ],
+          "area_pixels": 4822,
+          "sha256": "bca09c69d46e4d92d92b595c39b9d6e11a989699668355925ef5395fdbc0e569"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 3461,
+            "outline": {
+              "box_xyxy": [
+                25,
+                233,
+                101,
+                321
+              ],
+              "area_pixels": 3498,
+              "sha256": "0cdda39de484c4ddaf3d80d1cd7b62b411d9c0d35e542e6e80cfe3d92903c452"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1349,
+            "outline": {
+              "box_xyxy": [
+                95,
+                197,
+                137,
+                239
+              ],
+              "area_pixels": 1377,
+              "sha256": "a97b0c8e60643efa518bf960540f67ea60585a78e8f33e2d081c719fa8c491cc"
+            }
+          }
+        ]
+      }
+    },
+    "f147_p99_102": {
+      "start_frame": 149,
+      "seed_xy": [
+        110,
+        556
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "feb9c452baeb1495c0b413ca217a7c1ab272f19f51e4d6299c46d6e05b933932",
+      "first_shape": {
+        "H": [
+          0.29430527245912186,
+          0.28895722353080155,
+          0.28483431139289106
+        ],
+        "Q": 0.8242438488807764
+      },
+      "last_shape": {
+        "H": [
+          0.2048411736972331,
+          0.19834897006050622,
+          0.19354152971703442
+        ],
+        "Q": 0.8104749494681148
+      },
+      "next_contact": null
+    },
+    "f152_p16_18": {
+      "start_frame": 155,
+      "seed_xy": [
+        384,
+        174
+      ],
+      "last_frame": 192,
+      "end_reason": "another merger",
+      "outline_series_sha256": "a29df377c1bc84de71a8228b1fa911dee5f52099296c3e11e83cf4331d21da99",
+      "first_shape": {
+        "H": [
+          0.1454212570293888,
+          0.13670460425320152,
+          0.13192359848677937
+        ],
+        "Q": 0.5769206347694014
+      },
+      "last_shape": {
+        "H": [
+          0.11127238059049471,
+          0.10318929080591244,
+          0.09564821850345795
+        ],
+        "Q": 0.5082318780773123
+      },
+      "next_contact": {
+        "frame": 193,
+        "child": {
+          "box_xyxy": [
+            345,
+            153,
+            439,
+            255
+          ],
+          "area_pixels": 3843,
+          "sha256": "3325bef943e367385b560cf11593808340c1ce58980874f7b55746e124c5c7dd"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1911,
+            "outline": {
+              "box_xyxy": [
+                346,
+                153,
+                415,
+                197
+              ],
+              "area_pixels": 1913,
+              "sha256": "ee0b672f747adc6e0796303812659bada039523b8e1068ffade8282a8e19ec25"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1780,
+            "outline": {
+              "box_xyxy": [
+                381,
+                199,
+                439,
+                254
+              ],
+              "area_pixels": 1786,
+              "sha256": "6389ac2329aeead68d2351421475fb33232c2947f714662b5fe1e30485c8fda1"
+            }
+          }
+        ]
+      }
+    },
+    "f152_p25_33": {
+      "start_frame": 154,
+      "seed_xy": [
+        411,
+        222
+      ],
+      "last_frame": 192,
+      "end_reason": "another merger",
+      "outline_series_sha256": "2c521550e637c0d23dcfbace517d383e69bc29262ac22fa55edf8640617a3f04",
+      "first_shape": {
+        "H": [
+          0.18294216864005852,
+          0.17396656963916945,
+          0.16864867379770832
+        ],
+        "Q": 0.55800687903197
+      },
+      "last_shape": {
+        "H": [
+          0.11951030828602283,
+          0.10926549364081206,
+          0.10345255048579949
+        ],
+        "Q": 0.5230189719669502
+      },
+      "next_contact": {
+        "frame": 193,
+        "child": {
+          "box_xyxy": [
+            345,
+            153,
+            439,
+            255
+          ],
+          "area_pixels": 3843,
+          "sha256": "3325bef943e367385b560cf11593808340c1ce58980874f7b55746e124c5c7dd"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1780,
+            "outline": {
+              "box_xyxy": [
+                381,
+                199,
+                439,
+                254
+              ],
+              "area_pixels": 1786,
+              "sha256": "6389ac2329aeead68d2351421475fb33232c2947f714662b5fe1e30485c8fda1"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1911,
+            "outline": {
+              "box_xyxy": [
+                346,
+                153,
+                415,
+                197
+              ],
+              "area_pixels": 1913,
+              "sha256": "ee0b672f747adc6e0796303812659bada039523b8e1068ffade8282a8e19ec25"
+            }
+          }
+        ]
+      }
+    },
+    "f156_p39_32": {
+      "start_frame": 158,
+      "seed_xy": [
+        434,
+        304
+      ],
+      "last_frame": 182,
+      "end_reason": "another merger",
+      "outline_series_sha256": "3e6c35db59cd8099cb355432b985370d99843e554b535d3e9efdd22d0951726f",
+      "first_shape": {
+        "H": [
+          0.28485254054736,
+          0.2792432814997783,
+          0.275188104389652
+        ],
+        "Q": 0.6386409649141905
+      },
+      "last_shape": {
+        "H": [
+          0.25755837223859324,
+          0.25192308514996176,
+          0.24732244488809985
+        ],
+        "Q": 0.6454471635901636
+      },
+      "next_contact": {
+        "frame": 183,
+        "child": {
+          "box_xyxy": [
+            401,
+            251,
+            547,
+            357
+          ],
+          "area_pixels": 6724,
+          "sha256": "b341a571c1aa71e3ebcdca2f93eab20b053ca26a8de3de7a624ab7fce8893bec"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 4003,
+            "outline": {
+              "box_xyxy": [
+                401,
+                251,
+                479,
+                357
+              ],
+              "area_pixels": 4039,
+              "sha256": "bb59e2d95ff4b65ba4c0d6b68280e8294647ea3a21614086b0aa38b3f7c5573a"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 2575,
+            "outline": {
+              "box_xyxy": [
+                481,
+                267,
+                547,
+                343
+              ],
+              "area_pixels": 2588,
+              "sha256": "dd54d9916bdce3116a818f49165ca21d6b0ef2c586bc88842e67c88886fe9719"
+            }
+          }
+        ]
+      }
+    },
+    "f157_p56_53": {
+      "start_frame": 159,
+      "seed_xy": [
+        318,
+        430
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "74b083ab0d9adf4e5652209eeafc6c134e0b18fb7a28673a3c04e4487a176c64",
+      "first_shape": {
+        "H": [
+          0.2505854375358597,
+          0.24470640638218955,
+          0.24072124673874973
+        ],
+        "Q": 0.798083774622404
+      },
+      "last_shape": {
+        "H": [
+          0.1563686793254695,
+          0.14920627966043964,
+          0.1439428787395034
+        ],
+        "Q": 0.7747238969522905
+      },
+      "next_contact": null
+    },
+    "f165_p22_17": {
+      "start_frame": 167,
+      "seed_xy": [
+        214,
+        205
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "fb72c9cfded14dbdb0c7262b43ef11c71e98c6ddca38f3242fe1cf2b6cba8e09",
+      "first_shape": {
+        "H": [
+          0.19663895229367512,
+          0.1887208805783802,
+          0.18500149075033734
+        ],
+        "Q": 0.6898064163638189
+      },
+      "last_shape": {
+        "H": [
+          0.10031464553846936,
+          0.09194072906364781,
+          0.08635791613991928
+        ],
+        "Q": 0.676201478699367
+      },
+      "next_contact": null
+    },
+    "f183_p30_32": {
+      "start_frame": 185,
+      "seed_xy": [
+        452,
+        309
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "b73f6b6670fd5f443de2057f37de2c05b5b597fcb035d3449ac6ccbf898217a5",
+      "first_shape": {
+        "H": [
+          0.38743611112396525,
+          0.38445946265779085,
+          0.38227727316842597
+        ],
+        "Q": 0.44080990713861434
+      },
+      "last_shape": {
+        "H": [
+          0.33769769799680094,
+          0.33413624088957594,
+          0.33135617931848893
+        ],
+        "Q": 0.4429814867611181
+      },
+      "next_contact": null
+    },
+    "f193_p15_22": {
+      "start_frame": 195,
+      "seed_xy": [
+        399,
+        198
+      ],
+      "last_frame": 215,
+      "end_reason": "another merger",
+      "outline_series_sha256": "b41b7a8bbfd0afc6d2827612de403aa05d958ad8453ea14c6b8551f0ff1f57a4",
+      "first_shape": {
+        "H": [
+          0.36690441032121224,
+          0.3618438814012832,
+          0.35846573983075636
+        ],
+        "Q": 0.4742313066644082
+      },
+      "last_shape": {
+        "H": [
+          0.33177298999482174,
+          0.3262515370049255,
+          0.32179156581711843
+        ],
+        "Q": 0.4813122630914144
+      },
+      "next_contact": {
+        "frame": 216,
+        "child": {
+          "box_xyxy": [
+            347,
+            107,
+            519,
+            255
+          ],
+          "area_pixels": 8083,
+          "sha256": "78fe81646eb0b539699402d8e2ea11f7ef6440f00405a9076526edc9c797e2cf"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 4009,
+            "outline": {
+              "box_xyxy": [
+                346,
+                153,
+                439,
+                255
+              ],
+              "area_pixels": 4058,
+              "sha256": "deb097eaa7d5e4b6d37c55099cf58cf636bd2b84fbe88b7ad57c71b83b70f311"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 4027,
+            "outline": {
+              "box_xyxy": [
+                419,
+                107,
+                519,
+                177
+              ],
+              "area_pixels": 4059,
+              "sha256": "ec05deb2e2621e769a2f30bbc3a732244c4dbe2f10cf8aa8ffd1ebb7785128ee"
+            }
+          }
+        ]
+      }
+    },
+    "f197_p20_25": {
+      "start_frame": 199,
+      "seed_xy": [
+        296,
+        233
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "57437fa08cca163b0c7ce716595b96eac960a1b438f39e17da7545bea4795390",
+      "first_shape": {
+        "H": [
+          0.3140180400465252,
+          0.3097795653898574,
+          0.30660175074181495
+        ],
+        "Q": 0.618013712556787
+      },
+      "last_shape": {
+        "H": [
+          0.2746789254265798,
+          0.2706705040523203,
+          0.26757786586020016
+        ],
+        "Q": 0.614168167291553
+      },
+      "next_contact": null
+    },
+    "f220_p34_39": {
+      "start_frame": 222,
+      "seed_xy": [
+        361,
+        348
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "71f69640016c40a1914d55ce2e75c8935641f45e2cc2530a063557822d856e68",
+      "first_shape": {
+        "H": [
+          0.20726153414569914,
+          0.20214305576121105,
+          0.1993793310782811
+        ],
+        "Q": 0.431034901640505
+      },
+      "last_shape": {
+        "H": [
+          0.1927737277688658,
+          0.18758098883546304,
+          0.18504811008325572
+        ],
+        "Q": 0.43402331385456483
+      },
+      "next_contact": null
+    },
+    "f33_p22_23": {
+      "start_frame": 35,
+      "seed_xy": [
+        157,
+        166
+      ],
+      "last_frame": 40,
+      "end_reason": "another merger",
+      "outline_series_sha256": "925d4e0850598f93dd16bb8ad427f88052d6b49779d88ff886880e14e3553c32",
+      "first_shape": {
+        "H": [
+          0.14697135582050003,
+          0.13609265284291427,
+          0.12717609106184924
+        ],
+        "Q": 0.602996515913166
+      },
+      "last_shape": {
+        "H": [
+          0.13334757561408317,
+          0.12087562301127186,
+          0.10957113543535368
+        ],
+        "Q": 0.5785316030878856
+      },
+      "next_contact": {
+        "frame": 41,
+        "child": {
+          "box_xyxy": [
+            136,
+            141,
+            201,
+            182
+          ],
+          "area_pixels": 1227,
+          "sha256": "5365ac2e1ec58a2f672a54c60bb590963006d358b562276b275d8d9914f5216d"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 887,
+            "outline": {
+              "box_xyxy": [
+                137,
+                153,
+                187,
+                181
+              ],
+              "area_pixels": 895,
+              "sha256": "9b551593cd4eb2c7e649789803d63122e1c8823e011edea9faecb8c1f419426e"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 246,
+            "outline": {
+              "box_xyxy": [
+                181,
+                142,
+                201,
+                159
+              ],
+              "area_pixels": 251,
+              "sha256": "6c8df69c5c30686fe8451bd46b4bfcfba38f95116ea428fda98dac079662d042"
+            }
+          }
+        ]
+      }
+    },
+    "f33_p26_25": {
+      "start_frame": 35,
+      "seed_xy": [
+        239,
+        115
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "d71800ed043d11f1b80df2720f6af8b9bd568fdf59bc435a5c8324a86e35fc9b",
+      "first_shape": {
+        "H": [
+          0.1721949988846604,
+          0.1601948309246365,
+          0.14381151283072768
+        ],
+        "Q": 0.7721682920563546
+      },
+      "last_shape": {
+        "H": [
+          0.006588015028384575,
+          0.000854666162634854,
+          1.2928647555865425e-06
+        ],
+        "Q": 0.18210573774971703
+      },
+      "next_contact": null
+    },
+    "f39_p19_28": {
+      "start_frame": 41,
+      "seed_xy": [
+        194,
+        91
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "e7f4e69eed3f28428d4a9830e61f151a2ebae5cd7af2378db599119fc184bc2f",
+      "first_shape": {
+        "H": [
+          0.14711859015865636,
+          0.13526802996001064,
+          0.12711349432075458
+        ],
+        "Q": 0.5989218167663448
+      },
+      "last_shape": {
+        "H": [
+          0.01012149542230345,
+          0.0023899714827205765,
+          0.0006751065050808469
+        ],
+        "Q": 0.4107928963989386
+      },
+      "next_contact": null
+    },
+    "f41_p19_15": {
+      "start_frame": 43,
+      "seed_xy": [
+        165,
+        163
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "913ce2b5c16594413f0551d4f81147b0d198de99d64a3d6b96ef30b6f239b5f6",
+      "first_shape": {
+        "H": [
+          0.25037245843347355,
+          0.24220981864852953,
+          0.23551142148067228
+        ],
+        "Q": 0.7455183174970619
+      },
+      "last_shape": {
+        "H": [
+          0.026805991414604713,
+          0.018342535486727818,
+          0.013497354444540255
+        ],
+        "Q": 0.5538455359645377
+      },
+      "next_contact": null
+    },
+    "f42_p93_92": {
+      "start_frame": 44,
+      "seed_xy": [
+        140,
+        484
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "ff6dfd9817c8f80cb62a804b7296b8e530ed182f58d0da8fccad8d9c6f639eee",
+      "first_shape": {
+        "H": [
+          0.22580663284453562,
+          0.21675634844004055,
+          0.2106208873851223
+        ],
+        "Q": 0.6972801628972832
+      },
+      "last_shape": {
+        "H": [
+          0.02516886092492676,
+          0.0177813901885282,
+          0.014950115423005061
+        ],
+        "Q": 0.44260829511682453
+      },
+      "next_contact": null
+    },
+    "f44_p27_32": {
+      "start_frame": 46,
+      "seed_xy": [
+        238,
+        194
+      ],
+      "last_frame": 164,
+      "end_reason": "another merger",
+      "outline_series_sha256": "020ecb17251f3f8fe81e998e55d3e44c10e74e0e5a64026ae47364413fba8fec",
+      "first_shape": {
+        "H": [
+          0.15850563128579254,
+          0.1371438208290794,
+          0.12041972354161545
+        ],
+        "Q": 0.7128241329144079
+      },
+      "last_shape": {
+        "H": [
+          0.008584734198764932,
+          0.0009545311794416644,
+          3.0463303077876702e-06
+        ],
+        "Q": 0.13301588823172394
+      },
+      "next_contact": {
+        "frame": 165,
+        "child": {
+          "box_xyxy": [
+            183,
+            177,
+            249,
+            235
+          ],
+          "area_pixels": 1839,
+          "sha256": "5dbe07af20d794afe89f843535eb6db7ef7db880509799f510536d1578c17e1a"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 794,
+            "outline": {
+              "box_xyxy": [
+                216,
+                177,
+                249,
+                209
+              ],
+              "area_pixels": 812,
+              "sha256": "4f65286161320f195ff8acb8c6893a84ef8cd62df234435f6838a20b189c93c9"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 995,
+            "outline": {
+              "box_xyxy": [
+                183,
+                197,
+                217,
+                235
+              ],
+              "area_pixels": 1007,
+              "sha256": "efd04bcb6deb90dfb0e2e532143d76f17216dc2dd60126e8ba28a4ea5c444ed1"
+            }
+          }
+        ]
+      }
+    },
+    "f49_p154_147": {
+      "start_frame": 51,
+      "seed_xy": [
+        157,
+        550
+      ],
+      "last_frame": 80,
+      "end_reason": "another merger",
+      "outline_series_sha256": "6886279c5af3035e367c3faf17e3204ef8e5d6e02b727a69a5fa300a6e0b6264",
+      "first_shape": {
+        "H": [
+          0.20041500085225106,
+          0.18807118655918809,
+          0.1768881353820324
+        ],
+        "Q": 0.7856866692146139
+      },
+      "last_shape": {
+        "H": [
+          0.0888531350684596,
+          0.07385542494996067,
+          0.06307190705258958
+        ],
+        "Q": 0.7060672759402626
+      },
+      "next_contact": {
+        "frame": 81,
+        "child": {
+          "box_xyxy": [
+            101,
+            527,
+            172,
+            579
+          ],
+          "area_pixels": 1970,
+          "sha256": "62488f010a2a34e87ab156db7299bb332155f6658b289a6f39c7ed0dc5d2a5d8"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1031,
+            "outline": {
+              "box_xyxy": [
+                139,
+                527,
+                173,
+                579
+              ],
+              "area_pixels": 1047,
+              "sha256": "fa4e76392db3647ab522746e74a3c7b449d1fe94b666419da35cd41137f31f92"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 826,
+            "outline": {
+              "box_xyxy": [
+                102,
+                540,
+                135,
+                575
+              ],
+              "area_pixels": 838,
+              "sha256": "60b64886175eae0d526a5acce461fdc22c6c0a94ac4d5a3a7053bb32764d8cad"
+            }
+          }
+        ]
+      }
+    },
+    "f50_p23_22": {
+      "start_frame": 52,
+      "seed_xy": [
+        296,
+        80
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "c41314aed7a46b9ca1ea246b0d1b84e50236a5cda9c13841a3b7f2ae0a1d2d06",
+      "first_shape": {
+        "H": [
+          0.14566420782958944,
+          0.1371255169392951,
+          0.13159432875886623
+        ],
+        "Q": 0.6104625215536005
+      },
+      "last_shape": {
+        "H": [
+          0.011481601540079045,
+          0.005170576924143133,
+          0.0029822852331922167
+        ],
+        "Q": 0.35480613723227306
+      },
+      "next_contact": null
+    },
+    "f50_p66_81": {
+      "start_frame": 52,
+      "seed_xy": [
+        352,
+        344
+      ],
+      "last_frame": 219,
+      "end_reason": "another merger",
+      "outline_series_sha256": "bc9078bce1417737c3ff792d4c22256d1ba8a35b9027ac47f87da52acd1a93bd",
+      "first_shape": {
+        "H": [
+          0.15377291355237976,
+          0.14159142728276553,
+          0.1336535551457233
+        ],
+        "Q": 0.43816632143838197
+      },
+      "last_shape": {
+        "H": [
+          0.01389996618629552,
+          0.006299232728829596,
+          0.003725486946142942
+        ],
+        "Q": 0.3477672589421771
+      },
+      "next_contact": {
+        "frame": 220,
+        "child": {
+          "box_xyxy": [
+            322,
+            309,
+            419,
+            383
+          ],
+          "area_pixels": 4033,
+          "sha256": "d9b61237fbccbe9cfe217ad68a3408a86be3b02369cd60f79c7535d06b82ab31"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2923,
+            "outline": {
+              "box_xyxy": [
+                322,
+                309,
+                375,
+                383
+              ],
+              "area_pixels": 2948,
+              "sha256": "8a83a4234b5c7611b2f1f83631168fe681b38d3ba678a9df2a05c4394a642548"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1052,
+            "outline": {
+              "box_xyxy": [
+                377,
+                341,
+                419,
+                377
+              ],
+              "area_pixels": 1068,
+              "sha256": "e2b883e07b754f4e5a27e07e16c27ec32a5e038da704107e199733913253b15b"
+            }
+          }
+        ]
+      }
+    },
+    "f50_p91_83": {
+      "start_frame": 52,
+      "seed_xy": [
+        554,
+        403
+      ],
+      "last_frame": 71,
+      "end_reason": "another merger",
+      "outline_series_sha256": "f69a1bf1c30b541b192a6d699da94fae389f0ce05ec7f09dbc02f5f246e99017",
+      "first_shape": {
+        "H": [
+          0.16275432239458143,
+          0.15553311346849397,
+          0.15189342779010162
+        ],
+        "Q": 0.5979241929328627
+      },
+      "last_shape": {
+        "H": [
+          0.08980577865063555,
+          0.07977140191485643,
+          0.07360494738098788
+        ],
+        "Q": 0.5217262320651159
+      },
+      "next_contact": {
+        "frame": 72,
+        "child": {
+          "box_xyxy": [
+            517,
+            373,
+            579,
+            432
+          ],
+          "area_pixels": 1876,
+          "sha256": "e1dd10aa40d8017acb0ca83f21469c2bef8027194a8f9d476c03f3def8ffc751"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1706,
+            "outline": {
+              "box_xyxy": [
+                533,
+                373,
+                579,
+                431
+              ],
+              "area_pixels": 1706,
+              "sha256": "deddd08e0f0f80416c7123f52031e2171229021dfda0e4929233fdef8399d8ef"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 126,
+            "outline": {
+              "box_xyxy": [
+                517,
+                389,
+                530,
+                401
+              ],
+              "area_pixels": 131,
+              "sha256": "761d6ba2b0fcbb3ce84497a25d2eae0b1670db78cc378556a1edd0fb4a7ca4f7"
+            }
+          }
+        ]
+      }
+    },
+    "f52_p158_157": {
+      "start_frame": 54,
+      "seed_xy": [
+        193,
+        586
+      ],
+      "last_frame": 214,
+      "end_reason": "scan or overlay boundary",
+      "outline_series_sha256": "ac66c1a024f27de10a9af4dd57bc6656ded2aa6d92b82034edfa47051202a306",
+      "first_shape": {
+        "H": [
+          0.13848924438936194,
+          0.12226942144718789,
+          0.10546160081767264
+        ],
+        "Q": 0.7939491902986638
+      },
+      "last_shape": {
+        "H": [
+          0.011602275026582065,
+          0.0013098437664312845,
+          3.79805210914963e-05
+        ],
+        "Q": 0.26141933229420333
+      },
+      "next_contact": null
+    },
+    "f52_p61_66": {
+      "start_frame": 54,
+      "seed_xy": [
+        106,
+        311
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "58ca702820857d8293ce2724b6fb325a2d57ddf926718af95210909d4cc315ea",
+      "first_shape": {
+        "H": [
+          0.15983827685761887,
+          0.14882573640026653,
+          0.13928663582532574
+        ],
+        "Q": 0.5704103401312342
+      },
+      "last_shape": {
+        "H": [
+          0.005891897484392117,
+          0.0006309835401129282,
+          1.752180300851336e-08
+        ],
+        "Q": 0.18305507722398082
+      },
+      "next_contact": null
+    },
+    "f53_p21_15": {
+      "start_frame": 55,
+      "seed_xy": [
+        106,
+        154
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "375e12490432aedbc152809c56e1aac1d99ddcc3b8fdaa6ef42ec70c62d06df7",
+      "first_shape": {
+        "H": [
+          0.19430590519764757,
+          0.18385220904592148,
+          0.17569866901838016
+        ],
+        "Q": 0.6238501708026505
+      },
+      "last_shape": {
+        "H": [
+          0.009517189227097766,
+          0.0022055303460937203,
+          0.0008614205951769094
+        ],
+        "Q": 0.34751931457107904
+      },
+      "next_contact": null
+    },
+    "f53_p55_63": {
+      "start_frame": 55,
+      "seed_xy": [
+        282,
+        296
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "2904294ba3f4225581e71f7bd8f022437c50d91db10953da335ecd0c8fb5862a",
+      "first_shape": {
+        "H": [
+          0.1521003539181851,
+          0.1404926208934929,
+          0.1324229743177886
+        ],
+        "Q": 0.5934279860985379
+      },
+      "last_shape": {
+        "H": [
+          0.0077718117906960815,
+          0.001486451675589362,
+          0.0002970386841140149
+        ],
+        "Q": 0.3828827370584546
+      },
+      "next_contact": null
+    },
+    "f57_p91_94": {
+      "start_frame": 60,
+      "seed_xy": [
+        98,
+        434
+      ],
+      "last_frame": 110,
+      "end_reason": "another merger",
+      "outline_series_sha256": "c559b086a3cd2a4e62ebf40e6ae412a01a4627fec22ec80a51813f3791a5df86",
+      "first_shape": {
+        "H": [
+          0.19760738121838273,
+          0.1872182330804062,
+          0.18112367295674991
+        ],
+        "Q": 0.740698312833462
+      },
+      "last_shape": {
+        "H": [
+          0.09141240661710481,
+          0.08009630317694183,
+          0.07077380037432679
+        ],
+        "Q": 0.6321034573063515
+      },
+      "next_contact": {
+        "frame": 111,
+        "child": {
+          "box_xyxy": [
+            43,
+            401,
+            125,
+            453
+          ],
+          "area_pixels": 2008,
+          "sha256": "8e92ef1d5b8481392fd0e9ea0fcd1f0e99910d220950677e0c11cc2e9c35dbc1"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1454,
+            "outline": {
+              "box_xyxy": [
+                67,
+                415,
+                125,
+                451
+              ],
+              "area_pixels": 1467,
+              "sha256": "02a70aa25f7e8dc07a76e6bc899f6c019c131019fc22fdc7f4891aead790c4e0"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 490,
+            "outline": {
+              "box_xyxy": [
+                43,
+                401,
+                73,
+                425
+              ],
+              "area_pixels": 518,
+              "sha256": "e0325f924e977f3a890e72032b9763a28b3c4bff3219bc576438caccb845433c"
+            }
+          }
+        ]
+      }
+    },
+    "f61_p34_41": {
+      "start_frame": 63,
+      "seed_xy": [
+        398,
+        107
+      ],
+      "last_frame": 232,
+      "end_reason": "another merger",
+      "outline_series_sha256": "8b82ea74ada4ec25798ab9d65dbb80ff7ef57fca327fa5a4f8040eeb8b22218c",
+      "first_shape": {
+        "H": [
+          0.1769222270992178,
+          0.16606691244698368,
+          0.15679281192430494
+        ],
+        "Q": 0.5319505411752466
+      },
+      "last_shape": {
+        "H": [
+          0.01459878129183545,
+          0.006461308327231352,
+          0.0034868209454503862
+        ],
+        "Q": 0.26006371250696336
+      },
+      "next_contact": {
+        "frame": 233,
+        "child": {
+          "box_xyxy": [
+            375,
+            48,
+            462,
+            135
+          ],
+          "area_pixels": 2865,
+          "sha256": "72e1dfe370f48d81b4d14d41ef10771f1991f5e2473ecc62fb363f69be2fca01"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1274,
+            "outline": {
+              "box_xyxy": [
+                375,
+                89,
+                413,
+                133
+              ],
+              "area_pixels": 1298,
+              "sha256": "a91d2a90688d465767fa2ae188eb54733ed487d4b72ef23e400912b45425e8e3"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1489,
+            "outline": {
+              "box_xyxy": [
+                409,
+                49,
+                462,
+                103
+              ],
+              "area_pixels": 1490,
+              "sha256": "f419315992cffde70c55cb9ce252dbe4917c4320ca212ead75e33166aa97ab08"
+            }
+          }
+        ]
+      }
+    },
+    "f65_p136_144": {
+      "start_frame": 67,
+      "seed_xy": [
+        226,
+        547
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "9a6d018543e645e93919566a910b0607b47999567b1359a94e80356c1325b633",
+      "first_shape": {
+        "H": [
+          0.21843389524671097,
+          0.20968770427777894,
+          0.20645731950911173
+        ],
+        "Q": 0.7405901017477677
+      },
+      "last_shape": {
+        "H": [
+          0.06037677756319104,
+          0.05260541369483773,
+          0.048095657332153485
+        ],
+        "Q": 0.626043359879721
+      },
+      "next_contact": null
+    },
+    "f68_p16_23": {
+      "start_frame": 70,
+      "seed_xy": [
+        450,
+        152
+      ],
+      "last_frame": 76,
+      "end_reason": "another merger",
+      "outline_series_sha256": "229fe6081a285a5b69114445cf2db453450edab36fea73db7218e5643b4ebbf5",
+      "first_shape": {
+        "H": [
+          0.1770017149143822,
+          0.1646192778942267,
+          0.15577230540112996
+        ],
+        "Q": 0.5009347415448803
+      },
+      "last_shape": {
+        "H": [
+          0.13525502708099357,
+          0.12410169080022959,
+          0.1171469421976602
+        ],
+        "Q": 0.48651723837304667
+      },
+      "next_contact": {
+        "frame": 77,
+        "child": {
+          "box_xyxy": [
+            424,
+            109,
+            519,
+            173
+          ],
+          "area_pixels": 2845,
+          "sha256": "7d088b318205068974a92d457c2ffac07060330da295d308149bf3538cf6bcf6"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1115,
+            "outline": {
+              "box_xyxy": [
+                425,
+                134,
+                473,
+                173
+              ],
+              "area_pixels": 1124,
+              "sha256": "6075ba57cbf8e5f09ba904420b40bb27880fcbebc50e6e1221588d9464b563d1"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1617,
+            "outline": {
+              "box_xyxy": [
+                475,
+                109,
+                519,
+                155
+              ],
+              "area_pixels": 1621,
+              "sha256": "619f694855c4415305d99e417755b6a1a6cd2ef6790b0ffbc73f506affcd8d91"
+            }
+          }
+        ]
+      }
+    },
+    "f68_p54_63": {
+      "start_frame": 70,
+      "seed_xy": [
+        497,
+        309
+      ],
+      "last_frame": 115,
+      "end_reason": "another merger",
+      "outline_series_sha256": "c65a05445a4926548c0838edf088d927527349b42de14dec1aed31735d0c2c25",
+      "first_shape": {
+        "H": [
+          0.19968583187582023,
+          0.1908659107387186,
+          0.18410508486964638
+        ],
+        "Q": 0.6420203889073927
+      },
+      "last_shape": {
+        "H": [
+          0.06720037003723844,
+          0.054588187668140886,
+          0.045945279354466684
+        ],
+        "Q": 0.5704310858707626
+      },
+      "next_contact": {
+        "frame": 116,
+        "child": {
+          "box_xyxy": [
+            480,
+            265,
+            547,
+            341
+          ],
+          "area_pixels": 2232,
+          "sha256": "0526a05d98f3df144bf233933d37fd0731bc99756bede13b050e0ec2d2b8d3b4"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1337,
+            "outline": {
+              "box_xyxy": [
+                479,
+                285,
+                513,
+                341
+              ],
+              "area_pixels": 1349,
+              "sha256": "63ca059cb22d0948802493d32da26a16d4f5c15dd55c8af19b8c74fc11298e92"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 846,
+            "outline": {
+              "box_xyxy": [
+                511,
+                265,
+                547,
+                296
+              ],
+              "area_pixels": 854,
+              "sha256": "ff1b94660bea346abc78a9e21460b73530abf350c349fba4c63d495b47b4fb27"
+            }
+          }
+        ]
+      }
+    },
+    "f68_p72_64": {
+      "start_frame": 70,
+      "seed_xy": [
+        279,
+        352
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "44abca43ef24733b0cf6d412ac74c485a07a86c90cafc466cbccd88d3b9a0e00",
+      "first_shape": {
+        "H": [
+          0.1790598440204213,
+          0.17106740465076653,
+          0.16621052104064094
+        ],
+        "Q": 0.6339887153092082
+      },
+      "last_shape": {
+        "H": [
+          0.015149676577207116,
+          0.00608266053455131,
+          0.0020723312211352596
+        ],
+        "Q": 0.3854619883712164
+      },
+      "next_contact": null
+    },
+    "f69_p126_132": {
+      "start_frame": 71,
+      "seed_xy": [
+        79,
+        500
+      ],
+      "last_frame": 80,
+      "end_reason": "another merger",
+      "outline_series_sha256": "193b64b1cec1ef2b12f72b144d626487cbdc53811509fe2a2e7824273c36cea3",
+      "first_shape": {
+        "H": [
+          0.1809697780539813,
+          0.17322265577415175,
+          0.1624318256643802
+        ],
+        "Q": 0.7624219138589773
+      },
+      "last_shape": {
+        "H": [
+          0.13680318525298918,
+          0.1263701170485243,
+          0.11489281786503591
+        ],
+        "Q": 0.7231317972522184
+      },
+      "next_contact": {
+        "frame": 81,
+        "child": {
+          "box_xyxy": [
+            34,
+            480,
+            89,
+            521
+          ],
+          "area_pixels": 1385,
+          "sha256": "9cee0f6b9e6c1ec3615069addfba982c90c7f2dfa6f0231717dcfd617d68ce97"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 619,
+            "outline": {
+              "box_xyxy": [
+                67,
+                480,
+                89,
+                522
+              ],
+              "area_pixels": 641,
+              "sha256": "38b0b057c35c7df215cdd961751dd629bcff5c2eda18687cf8684fb18a77d847"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 709,
+            "outline": {
+              "box_xyxy": [
+                34,
+                480,
+                63,
+                513
+              ],
+              "area_pixels": 713,
+              "sha256": "19407022e9b2fecc76b580c255e3fc4b5c64475761ded38711c358cd2d3a3cf7"
+            }
+          }
+        ]
+      }
+    },
+    "f72_p74_79": {
+      "start_frame": 74,
+      "seed_xy": [
+        551,
+        404
+      ],
+      "last_frame": 96,
+      "end_reason": "another merger",
+      "outline_series_sha256": "17e42b47339474722beeb10736c309f28718d0d003b2d2efa027e47671724abe",
+      "first_shape": {
+        "H": [
+          0.1865644719112145,
+          0.17903183094404584,
+          0.1718372871617615
+        ],
+        "Q": 0.432103898045963
+      },
+      "last_shape": {
+        "H": [
+          0.13742736192068394,
+          0.12965929183152614,
+          0.12408064587500689
+        ],
+        "Q": 0.40559512389982677
+      },
+      "next_contact": {
+        "frame": 97,
+        "child": {
+          "box_xyxy": [
+            465,
+            373,
+            581,
+            433
+          ],
+          "area_pixels": 3890,
+          "sha256": "bb4079ba7cfe8e7aa08996de98aa0a583d4eca904464ab1e0cf6b23a5f597e7c"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2182,
+            "outline": {
+              "box_xyxy": [
+                515,
+                374,
+                581,
+                433
+              ],
+              "area_pixels": 2183,
+              "sha256": "abae58addb3d9fe2b757921de1ae42ee195a6652100c17d07732e8b683371fd5"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1599,
+            "outline": {
+              "box_xyxy": [
+                465,
+                374,
+                511,
+                423
+              ],
+              "area_pixels": 1600,
+              "sha256": "9d3a4cd7c573956fd254b197a0c1f6bffd1a1b05ae88128a27fe07b6f515165a"
+            }
+          }
+        ]
+      }
+    },
+    "f75_p19_13": {
+      "start_frame": 77,
+      "seed_xy": [
+        116,
+        49
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "9666d91cb720637e56a722958ff3756ac27fc9b0ab4bfb93db104158242d63de",
+      "first_shape": {
+        "H": [
+          0.16861434192690827,
+          0.16013415506567108,
+          0.1553930417623285
+        ],
+        "Q": 0.6956383289650075
+      },
+      "last_shape": {
+        "H": [
+          0.008531673601989587,
+          0.0036145974108640067,
+          0.002016991098695242
+        ],
+        "Q": 0.5106037087194649
+      },
+      "next_contact": null
+    },
+    "f75_p80_82": {
+      "start_frame": 77,
+      "seed_xy": [
+        353,
+        413
+      ],
+      "last_frame": 156,
+      "end_reason": "another merger",
+      "outline_series_sha256": "a822e0d8cdc5bf3ed7516b087d2cbb1881f6c82100d29817d12a8165406fa9e8",
+      "first_shape": {
+        "H": [
+          0.17041355217518872,
+          0.16279391531103382,
+          0.15759709892039497
+        ],
+        "Q": 0.7262371624649807
+      },
+      "last_shape": {
+        "H": [
+          0.04813595907535417,
+          0.03836484758478309,
+          0.032507272121266695
+        ],
+        "Q": 0.6275735868228065
+      },
+      "next_contact": {
+        "frame": 157,
+        "child": {
+          "box_xyxy": [
+            252,
+            394,
+            389,
+            467
+          ],
+          "area_pixels": 4411,
+          "sha256": "62e9d9f61d76e4bf2e49763d27c1fbeea8179f01badd389480bd5a7d0c74e0f6"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1868,
+            "outline": {
+              "box_xyxy": [
+                321,
+                395,
+                389,
+                432
+              ],
+              "area_pixels": 1873,
+              "sha256": "a4f5c7d1f758738c88b33ce03c8d89d21b1fe00997d56610f4f113a6fe313d20"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 2446,
+            "outline": {
+              "box_xyxy": [
+                253,
+                415,
+                323,
+                467
+              ],
+              "area_pixels": 2459,
+              "sha256": "2ddd88bc050fc490e9623d3b1e7f321845a18c4c926fafb011cf43cc0890659c"
+            }
+          }
+        ]
+      }
+    },
+    "f77_p34_39": {
+      "start_frame": 79,
+      "seed_xy": [
+        476,
+        140
+      ],
+      "last_frame": 215,
+      "end_reason": "another merger",
+      "outline_series_sha256": "18e0bb1255a2c5502b5dcbb934f91e0bc7c68c6f708bb644a18ef6df02f417b4",
+      "first_shape": {
+        "H": [
+          0.20943466129669175,
+          0.20132641262463113,
+          0.19557314419603788
+        ],
+        "Q": 0.7573763323274711
+      },
+      "last_shape": {
+        "H": [
+          0.05057621893324582,
+          0.04220289505459185,
+          0.038106734065964654
+        ],
+        "Q": 0.6666898491587854
+      },
+      "next_contact": {
+        "frame": 216,
+        "child": {
+          "box_xyxy": [
+            347,
+            107,
+            519,
+            255
+          ],
+          "area_pixels": 8083,
+          "sha256": "78fe81646eb0b539699402d8e2ea11f7ef6440f00405a9076526edc9c797e2cf"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 4027,
+            "outline": {
+              "box_xyxy": [
+                419,
+                107,
+                519,
+                177
+              ],
+              "area_pixels": 4059,
+              "sha256": "ec05deb2e2621e769a2f30bbc3a732244c4dbe2f10cf8aa8ffd1ebb7785128ee"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 4009,
+            "outline": {
+              "box_xyxy": [
+                346,
+                153,
+                439,
+                255
+              ],
+              "area_pixels": 4058,
+              "sha256": "deb097eaa7d5e4b6d37c55099cf58cf636bd2b84fbe88b7ad57c71b83b70f311"
+            }
+          }
+        ]
+      }
+    },
+    "f81_p120_121": {
+      "start_frame": 83,
+      "seed_xy": [
+        61,
+        496
+      ],
+      "last_frame": 195,
+      "end_reason": "another merger",
+      "outline_series_sha256": "73b93a77473210c0d6cce1d3e8ba64b30f111976ef46254dc3bb21f92090b2a0",
+      "first_shape": {
+        "H": [
+          0.22235287439832063,
+          0.21796721914506467,
+          0.2144815531338916
+        ],
+        "Q": 0.48693976280489754
+      },
+      "last_shape": {
+        "H": [
+          0.06804715428053543,
+          0.059604886375046795,
+          0.053857791927422016
+        ],
+        "Q": 0.4224890628658946
+      },
+      "next_contact": {
+        "frame": 196,
+        "child": {
+          "box_xyxy": [
+            2,
+            453,
+            89,
+            529
+          ],
+          "area_pixels": 3112,
+          "sha256": "76d1e4349a382fcf669ea1341f67adcf3a5cbbd7fe732fe28cd6c8718c3f2796"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1914,
+            "outline": {
+              "box_xyxy": [
+                29,
+                479,
+                89,
+                523
+              ],
+              "area_pixels": 1915,
+              "sha256": "63d9c5aaef38ceba0dd6a9e760169ef043032ba200984da21146b7a28fe973a5"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1154,
+            "outline": {
+              "box_xyxy": [
+                2,
+                453,
+                26,
+                529
+              ],
+              "area_pixels": 1158,
+              "sha256": "0db7d526584248127252482633190c767a0f18c564175f4c3315468e478ba9a0"
+            }
+          }
+        ]
+      }
+    },
+    "f81_p128_134": {
+      "start_frame": 83,
+      "seed_xy": [
+        141,
+        557
+      ],
+      "last_frame": 146,
+      "end_reason": "another merger",
+      "outline_series_sha256": "1bbf8d97453420a8c0e09d414669a840faa0ca785b059d3896373f63c71717be",
+      "first_shape": {
+        "H": [
+          0.2566254246253252,
+          0.25029635242462567,
+          0.24600689456886882
+        ],
+        "Q": 0.5441276391794299
+      },
+      "last_shape": {
+        "H": [
+          0.15345417667392192,
+          0.1469950145462391,
+          0.14255849264933573
+        ],
+        "Q": 0.49325238060149423
+      },
+      "next_contact": {
+        "frame": 147,
+        "child": {
+          "box_xyxy": [
+            43,
+            527,
+            173,
+            582
+          ],
+          "area_pixels": 4131,
+          "sha256": "2f1b57fb0a659c248f203136865c0304e0f9ca04c629882589534917a983af08"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2505,
+            "outline": {
+              "box_xyxy": [
+                97,
+                527,
+                173,
+                582
+              ],
+              "area_pixels": 2546,
+              "sha256": "486788a98c18d5a7b5f9d3d602b9f2b19112e1295c0b89e3493bd0f3b97963d1"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1573,
+            "outline": {
+              "box_xyxy": [
+                43,
+                534,
+                93,
+                577
+              ],
+              "area_pixels": 1584,
+              "sha256": "e3f8c85f1892b608a406d39a1f47428fbefa16dbb849b094224357d47bd2465d"
+            }
+          }
+        ]
+      }
+    },
+    "f82_p40_38": {
+      "start_frame": 84,
+      "seed_xy": [
+        539,
+        241
+      ],
+      "last_frame": 95,
+      "end_reason": "another merger",
+      "outline_series_sha256": "24450031caddf53c2192cce578cf71d33035287630725896108d9169216ee59e",
+      "first_shape": {
+        "H": [
+          0.15630876940495875,
+          0.146938748492779,
+          0.1417371488577822
+        ],
+        "Q": 0.7573993210324855
+      },
+      "last_shape": {
+        "H": [
+          0.16186918283295315,
+          0.15181988269580693,
+          0.14384233679068448
+        ],
+        "Q": 0.7513155584587351
+      },
+      "next_contact": {
+        "frame": 96,
+        "child": {
+          "box_xyxy": [
+            493,
+            185,
+            565,
+            258
+          ],
+          "area_pixels": 2248,
+          "sha256": "780053dc5d684e6639d279f214f76de7fb12ea100e05a285d24c10e16d5b31ce"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1087,
+            "outline": {
+              "box_xyxy": [
+                505,
+                227,
+                565,
+                257
+              ],
+              "area_pixels": 1102,
+              "sha256": "e19e6cd1a388d3830f3d023e156e48df66620bd51bbbf621f1a2835ff6cdf0db"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1108,
+            "outline": {
+              "box_xyxy": [
+                493,
+                185,
+                535,
+                221
+              ],
+              "area_pixels": 1123,
+              "sha256": "3b1128fb317e6e606c14f11e0fe72c1a571f6572c9159067775b075c0eced6e9"
+            }
+          }
+        ]
+      }
+    },
+    "f83_p13_19": {
+      "start_frame": 85,
+      "seed_xy": [
+        329,
+        139
+      ],
+      "last_frame": 123,
+      "end_reason": "another merger",
+      "outline_series_sha256": "28a306421bccf08603f9af70ede9f91dba8f77bcee80b4afc55f2105ebd0ad03",
+      "first_shape": {
+        "H": [
+          0.1630826302363747,
+          0.15486058150593374,
+          0.15007426969438187
+        ],
+        "Q": 0.5796574290723133
+      },
+      "last_shape": {
+        "H": [
+          0.08919871787672262,
+          0.07808734196656941,
+          0.0725119791714599
+        ],
+        "Q": 0.570488016441916
+      },
+      "next_contact": {
+        "frame": 124,
+        "child": {
+          "box_xyxy": [
+            250,
+            113,
+            361,
+            173
+          ],
+          "area_pixels": 3524,
+          "sha256": "d8e17e81d3f32c2df79ce5ceef67bb782e4a5497779c25cf0215014a0f73b551"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2406,
+            "outline": {
+              "box_xyxy": [
+                289,
+                112,
+                361,
+                173
+              ],
+              "area_pixels": 2429,
+              "sha256": "dc239baf222ab0f53bc7731dde90494a74ebb98978e2d416fc399d7cb547c2d6"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 1072,
+            "outline": {
+              "box_xyxy": [
+                249,
+                133,
+                287,
+                173
+              ],
+              "area_pixels": 1109,
+              "sha256": "510afdedb1a93a39624c514586d5215ab172b4f098f9f6f1feb7a6227965dd9d"
+            }
+          }
+        ]
+      }
+    },
+    "f89_p43_54": {
+      "start_frame": 91,
+      "seed_xy": [
+        49,
+        285
+      ],
+      "last_frame": 140,
+      "end_reason": "another merger",
+      "outline_series_sha256": "015c3b40eb215e76aabc5efc782dfc93fdd858cc17d24fc0214fd18cef9e5025",
+      "first_shape": {
+        "H": [
+          0.18379234041003845,
+          0.1756097394531403,
+          0.17028626614093512
+        ],
+        "Q": 0.4766239933180293
+      },
+      "last_shape": {
+        "H": [
+          0.069111663160352,
+          0.06129174909694468,
+          0.055326826940246265
+        ],
+        "Q": 0.45397374784732025
+      },
+      "next_contact": {
+        "frame": 141,
+        "child": {
+          "box_xyxy": [
+            24,
+            231,
+            103,
+            321
+          ],
+          "area_pixels": 3072,
+          "sha256": "032b61cac422bfe838a41a94409cf9bb6d5663ce48d7ac18eb3057c0db502db7"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 1861,
+            "outline": {
+              "box_xyxy": [
+                24,
+                259,
+                75,
+                321
+              ],
+              "area_pixels": 1900,
+              "sha256": "ba6e9f73017aeb62507676d56af7707db92b40466ac7852b2c21497e50699ff4"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 991,
+            "outline": {
+              "box_xyxy": [
+                63,
+                235,
+                103,
+                265
+              ],
+              "area_pixels": 1009,
+              "sha256": "25481016a6f3212935be4da3ce29893ed52bd1a2d14823c80e85432ab7611fc6"
+            }
+          }
+        ]
+      }
+    },
+    "f92_p40_31": {
+      "start_frame": 94,
+      "seed_xy": [
+        160,
+        251
+      ],
+      "last_frame": 133,
+      "end_reason": "another merger",
+      "outline_series_sha256": "01aa1cc3e2bdfabca471ba5350ac92dd2ba1897373064c9746c8a447e7224d52",
+      "first_shape": {
+        "H": [
+          0.17606485275978312,
+          0.16564056709896013,
+          0.1590857212017983
+        ],
+        "Q": 0.4309917902195262
+      },
+      "last_shape": {
+        "H": [
+          0.08324106880875926,
+          0.07307368976538564,
+          0.06524375133178673
+        ],
+        "Q": 0.4204078243474823
+      },
+      "next_contact": {
+        "frame": 134,
+        "child": {
+          "box_xyxy": [
+            135,
+            215,
+            184,
+            319
+          ],
+          "area_pixels": 3138,
+          "sha256": "d1621b8ebae4e7938364919869b9140b2662c2e6d2a10bcb7bb010e90c815fe9"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2144,
+            "outline": {
+              "box_xyxy": [
+                135,
+                215,
+                183,
+                284
+              ],
+              "area_pixels": 2172,
+              "sha256": "c5baaaed5294185dd3fda4289569f025bbc9e78a868d5aa1b39882ee0e54a681"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 934,
+            "outline": {
+              "box_xyxy": [
+                135,
+                288,
+                177,
+                319
+              ],
+              "area_pixels": 955,
+              "sha256": "639a48d31f9ac2ff6c804234a2487122dbe29b99c1948bcd8b7b923ebc947b44"
+            }
+          }
+        ]
+      }
+    },
+    "f96_p24_35": {
+      "start_frame": 98,
+      "seed_xy": [
+        522,
+        225
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "786d5e3a49c8d7769425383053d4090de6ac1a1fb1d145ebbd854f9ed77d4518",
+      "first_shape": {
+        "H": [
+          0.3102128878284035,
+          0.30375557759967764,
+          0.29985513548899567
+        ],
+        "Q": 0.6710128219513564
+      },
+      "last_shape": {
+        "H": [
+          0.13581633343162636,
+          0.12819165467838434,
+          0.12427259716425265
+        ],
+        "Q": 0.623326044608925
+      },
+      "next_contact": null
+    },
+    "f96_p53_46": {
+      "start_frame": 98,
+      "seed_xy": [
+        229,
+        306
+      ],
+      "last_frame": 234,
+      "end_reason": "movie end",
+      "outline_series_sha256": "4f3d26abd8b1ba47df05a351dfea1d9ea27066402118221b393335d10edd5ca8",
+      "first_shape": {
+        "H": [
+          0.1973902374162727,
+          0.19250173301107731,
+          0.18834241594620071
+        ],
+        "Q": 0.7005349952975086
+      },
+      "last_shape": {
+        "H": [
+          0.013073274678392921,
+          0.007221051604179962,
+          0.004656279067614011
+        ],
+        "Q": 0.5655593356232775
+      },
+      "next_contact": null
+    },
+    "f97_p56_62": {
+      "start_frame": 99,
+      "seed_xy": [
+        64,
+        359
+      ],
+      "last_frame": 124,
+      "end_reason": "another merger",
+      "outline_series_sha256": "0ad8a2f8773eb499a7063e7267258910aaf65cced1e76b252ad9dca0de809599",
+      "first_shape": {
+        "H": [
+          0.17137070776127827,
+          0.16451704225545827,
+          0.16260890274582862
+        ],
+        "Q": 0.7384826178228197
+      },
+      "last_shape": {
+        "H": [
+          0.14693678270544874,
+          0.13725182469465647,
+          0.13095050929743768
+        ],
+        "Q": 0.7277240334121499
+      },
+      "next_contact": {
+        "frame": 125,
+        "child": {
+          "box_xyxy": [
+            2,
+            333,
+            108,
+            389
+          ],
+          "area_pixels": 3057,
+          "sha256": "f463645b55fdf6bba4c85eee277a52f7496200f0082ee3920c10c33c11eff307"
+        },
+        "donors": [
+          {
+            "role": "tracked",
+            "overlap_pixels": 2389,
+            "outline": {
+              "box_xyxy": [
+                25,
+                333,
+                109,
+                385
+              ],
+              "area_pixels": 2421,
+              "sha256": "167f93e5b09c84bc684ce9b65c2b2094ff4197fcbe4cd472bdf1c6c1fee5e920"
+            }
+          },
+          {
+            "role": "neighbor",
+            "overlap_pixels": 640,
+            "outline": {
+              "box_xyxy": [
+                2,
+                347,
+                23,
+                389
+              ],
+              "area_pixels": 643,
+              "sha256": "f1ba9a1e9e307004c6bd266fc950832f1321746393c4f6a48f0539b3d5bdab77"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

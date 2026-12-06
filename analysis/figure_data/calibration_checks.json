@@ -1,0 +1,168 @@
+{
+  "within_film_B_95_um2_s": [
+    1.5527220188032062e-05,
+    2.8218416992537833e-05
+  ],
+  "excluded_related_tracks": [
+    13,
+    14,
+    27,
+    30,
+    31,
+    38,
+    47,
+    48,
+    51,
+    60,
+    61,
+    69,
+    73,
+    74,
+    78,
+    84,
+    85,
+    88,
+    104,
+    120,
+    139,
+    147,
+    148,
+    159
+  ],
+  "disjoint_tracks": [
+    9,
+    16,
+    17,
+    25,
+    26,
+    39,
+    46,
+    56,
+    68,
+    70,
+    75,
+    79,
+    96,
+    98,
+    99,
+    102,
+    109,
+    110,
+    113,
+    114,
+    115,
+    119,
+    122,
+    124,
+    125,
+    126,
+    133,
+    142,
+    144,
+    146,
+    158
+  ],
+  "disjoint_intervals": 78,
+  "disjoint_B_um2_s": 2.6099941109010612e-05,
+  "complete_territory_intervals": 76,
+  "complete_territory_tracks": 30,
+  "complete_territory_B_um2_s": {
+    "curvature": 2.6125412246897614e-05,
+    "both": 3.895174628717476e-05
+  },
+  "sites": 15,
+  "families": 9,
+  "side_times": 370,
+  "site_mean_absolute_depth_errors_nm": {
+    "f111_p70_69": {
+      "all_holes": 25.20474246863287,
+      "disjoint_holes": 21.62929913420906,
+      "common_drive_complete_territories": 21.622058357182887,
+      "local_drive_complete_territories": 38.06889790569823
+    },
+    "f113_p24_32": {
+      "all_holes": 34.613932581806004,
+      "disjoint_holes": 29.591864788106882,
+      "common_drive_complete_territories": 29.46055610286575,
+      "local_drive_complete_territories": 22.69769954798189
+    },
+    "f116_p44_39": {
+      "all_holes": 13.169940323824822,
+      "disjoint_holes": 13.52222969788707,
+      "common_drive_complete_territories": 13.540026602733484,
+      "local_drive_complete_territories": 47.40486170486362
+    },
+    "f120_p67_74": {
+      "all_holes": 11.42617652565805,
+      "disjoint_holes": 9.96452935491705,
+      "common_drive_complete_territories": 9.96452935491707,
+      "local_drive_complete_territories": 27.619161272231924
+    },
+    "f124_p12_14": {
+      "all_holes": 33.29553414843477,
+      "disjoint_holes": 35.69560342863008,
+      "common_drive_complete_territories": 35.707433372899125,
+      "local_drive_complete_territories": 76.32364150049276
+    },
+    "f127_p54_59": {
+      "all_holes": 40.264718747851056,
+      "disjoint_holes": 35.51820985814632,
+      "common_drive_complete_territories": 35.310017370939185,
+      "local_drive_complete_territories": 25.104601730181518
+    },
+    "f134_p26_42": {
+      "all_holes": 91.5205048029643,
+      "disjoint_holes": 84.14277600348254,
+      "common_drive_complete_territories": 84.14051972785573,
+      "local_drive_complete_territories": 24.21881005735459
+    },
+    "f152_p16_18": {
+      "all_holes": 55.26094456128871,
+      "disjoint_holes": 58.24743587541342,
+      "common_drive_complete_territories": 58.3160842964332,
+      "local_drive_complete_territories": 89.55925353716819
+    },
+    "f152_p25_33": {
+      "all_holes": 16.000500876910586,
+      "disjoint_holes": 12.719627332119602,
+      "common_drive_complete_territories": 12.478297999653828,
+      "local_drive_complete_territories": 25.157347208169853
+    },
+    "f156_p39_32": {
+      "all_holes": 22.929222601101255,
+      "disjoint_holes": 21.231179172066824,
+      "common_drive_complete_territories": 21.231179172066824,
+      "local_drive_complete_territories": 21.933221390066493
+    },
+    "f157_p56_53": {
+      "all_holes": 49.17475232606635,
+      "disjoint_holes": 43.85017827148364,
+      "common_drive_complete_territories": 43.73600652857689,
+      "local_drive_complete_territories": 26.840421842681167
+    },
+    "f165_p22_17": {
+      "all_holes": 18.53428163815459,
+      "disjoint_holes": 18.238428727196116,
+      "common_drive_complete_territories": 18.18666704875216,
+      "local_drive_complete_territories": 49.049770275966424
+    },
+    "f183_p30_32": {
+      "all_holes": 24.76414977901342,
+      "disjoint_holes": 28.408935728911597,
+      "common_drive_complete_territories": 28.48505810332182,
+      "local_drive_complete_territories": 68.93124005916414
+    },
+    "f193_p15_22": {
+      "all_holes": 28.845362008711632,
+      "disjoint_holes": 25.674499235624886,
+      "common_drive_complete_territories": 25.60810127325844,
+      "local_drive_complete_territories": 11.451848059490686
+    },
+    "f197_p20_25": {
+      "all_holes": 27.591118537824258,
+      "disjoint_holes": 22.538334814987486,
+      "common_drive_complete_territories": 22.538334814987486,
+      "local_drive_complete_territories": 15.978650926838661
+    }
+  }
+}

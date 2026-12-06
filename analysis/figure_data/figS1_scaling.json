@@ -1,0 +1,241 @@
+{
+  "fits": {
+    "free": {
+      "success": true,
+      "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "at_limit": false,
+      "exponent": 2.4151507523469964,
+      "shape_log_time_per_0.1_elongation": null,
+      "log_scatter": 0.283907872752444,
+      "median_minutes_at_reference_size": 12.961942309372468,
+      "reference_length_um": 0.5411616313825767,
+      "log_probability_sum": -31.778261616213943,
+      "parameters": [
+        2.5620175492451542,
+        2.4151507523469964,
+        -1.2591054851640517
+      ]
+    },
+    "fixed": {
+      "0": {
+        "success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "at_limit": false,
+        "exponent": 0,
+        "shape_log_time_per_0.1_elongation": null,
+        "log_scatter": 0.9035799844516292,
+        "median_minutes_at_reference_size": 16.13743233096479,
+        "reference_length_um": 0.5411616313825767,
+        "log_probability_sum": -44.10553057442052,
+        "parameters": [
+          2.7811415628852574,
+          -0.10139064552823483
+        ]
+      },
+      "2": {
+        "success": true,
+        "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "at_limit": false,
+        "exponent": 2,
+        "shape_log_time_per_0.1_elongation": null,
+        "log_scatter": 0.3082184202615837,
+        "median_minutes_at_reference_size": 12.90637905347516,
+        "reference_length_um": 0.5411616313825767,
+        "log_probability_sum": -32.88793693512947,
+        "parameters": [
+          2.5577216894120522,
+          -1.176946590647901
+        ]
+      },
+      "3": {
+        "success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "at_limit": false,
+        "exponent": 3,
+        "shape_log_time_per_0.1_elongation": null,
+        "log_scatter": 0.34564274276044904,
+        "median_minutes_at_reference_size": 13.599171571313368,
+        "reference_length_um": 0.5411616313825767,
+        "log_probability_sum": -33.6206356962153,
+        "parameters": [
+          2.610008877012664,
+          -1.0623495727307104
+        ]
+      }
+    }
+  },
+  "counts": {
+    "interval": 13,
+    "right censored": 16,
+    "unconfirmed final reading": 0
+  },
+  "blocks": 17,
+  "histories": 29,
+  "leave_one_block_out": {
+    "mean_held_log_probabilities": {
+      "0": -2.7775351834285305,
+      "2": -2.011904670203818,
+      "3": -2.065219279070182
+    },
+    "square_minus_cube": 0.053314608866363855,
+    "blocks_favoring_square_over_cube": 8,
+    "held_blocks": [
+      {
+        "block": "f108_p50_54",
+        "scores": {
+          "0": -1.6732366757032509,
+          "2": -0.8949103752227694,
+          "3": -0.7724332721540899
+        }
+      },
+      {
+        "block": "f113_p24_32",
+        "scores": {
+          "0": -5.320946666306502,
+          "2": -4.339264526163266,
+          "3": -4.197503777502565
+        }
+      },
+      {
+        "block": "f120_p67_74",
+        "scores": {
+          "0": -2.5522836004644227,
+          "2": -2.1076592159457253,
+          "3": -1.9916994601136724
+        }
+      },
+      {
+        "block": "f141_p35_32",
+        "scores": {
+          "0": -4.650372943773757,
+          "2": -3.732784299342833,
+          "3": -4.9318796548913415
+        }
+      },
+      {
+        "block": "f152_p16_18",
+        "scores": {
+          "0": -1.3530314834188824,
+          "2": -1.2536525083069328,
+          "3": -1.6782297278425553
+        }
+      },
+      {
+        "block": "f33_p22_23",
+        "scores": {
+          "0": -0.013841127000770786,
+          "2": -0.0009226065387004952,
+          "3": -0.04265149593117332
+        }
+      },
+      {
+        "block": "f44_p27_32",
+        "scores": {
+          "0": -7.491309938587844,
+          "2": -1.9667600256254538,
+          "3": -2.1086603539033097
+        }
+      },
+      {
+        "block": "f49_p154_147",
+        "scores": {
+          "0": -2.6670330840495344,
+          "2": -1.501837288599706,
+          "3": -1.3122626490956992
+        }
+      },
+      {
+        "block": "f50_p66_81",
+        "scores": {
+          "0": -4.106539036290463,
+          "2": -3.790987804413776,
+          "3": -3.6625329747886504
+        }
+      },
+      {
+        "block": "f50_p91_83",
+        "scores": {
+          "0": -0.31396609374272416,
+          "2": -0.12090906665633594,
+          "3": -0.1573888161029228
+        }
+      },
+      {
+        "block": "f57_p91_94",
+        "scores": {
+          "0": -4.375193647424613,
+          "2": -4.322321379337475,
+          "3": -4.794638034148209
+        }
+      },
+      {
+        "block": "f61_p34_41",
+        "scores": {
+          "0": -4.252374407032499,
+          "2": -3.345362986091361,
+          "3": -2.5662559620230545
+        }
+      },
+      {
+        "block": "f69_p126_132",
+        "scores": {
+          "0": -2.711088079801018,
+          "2": -2.833378746833438,
+          "3": -2.665073018333259
+        }
+      },
+      {
+        "block": "f82_p40_38",
+        "scores": {
+          "0": -0.09851429379164177,
+          "2": -0.041244563462788875,
+          "3": -0.1592548271979158
+        }
+      },
+      {
+        "block": "f83_p13_19",
+        "scores": {
+          "0": -0.7839532605794887,
+          "2": -0.5051793635506341,
+          "3": -0.2013981653903778
+        }
+      },
+      {
+        "block": "f92_p40_31",
+        "scores": {
+          "0": -4.424871462291305,
+          "2": -3.4152485523440355,
+          "3": -3.8596610554754305
+        }
+      },
+      {
+        "block": "f97_p56_62",
+        "scores": {
+          "0": -0.4295423180263042,
+          "2": -0.029956085029681338,
+          "3": -0.007204499298871673
+        }
+      }
+    ]
+  },
+  "family_interval_95_exponent": [
+    1.8295779870709572,
+    2.799969223005709
+  ],
+  "alternate_length_lateral_depth": {
+    "success": true,
+    "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "at_limit": false,
+    "exponent": 1.4770024634294994,
+    "shape_log_time_per_0.1_elongation": null,
+    "log_scatter": 0.30938981214908867,
+    "median_minutes_at_reference_size": 12.803971481507615,
+    "reference_length_um": 0.28456910808486124,
+    "log_probability_sum": -32.95681010700403,
+    "parameters": [
+      2.5497553947939533,
+      1.4770024634294994,
+      -1.1731532691516606
+    ]
+  }
+}

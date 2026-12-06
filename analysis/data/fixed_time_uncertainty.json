@@ -1,0 +1,313 @@
+{
+  "16": {
+    "cases": [
+      "f111_p70_69",
+      "f113_p24_32",
+      "f116_p44_39",
+      "f120_p67_74",
+      "f124_p12_14",
+      "f127_p54_59",
+      "f134_p26_42",
+      "f141_p35_32",
+      "f147_p99_102",
+      "f152_p16_18",
+      "f152_p25_33",
+      "f156_p39_32",
+      "f157_p56_53",
+      "f165_p22_17",
+      "f183_p30_32",
+      "f193_p15_22",
+      "f197_p20_25"
+    ],
+    "blocks": 11,
+    "optical": {
+      "35/1": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.5948680852793828,
+          "interior": 1.131295922987718,
+          "exterior": 1.2307008257189187
+        },
+        "local_closer": {
+          "interior": 13,
+          "exterior": 15
+        }
+      },
+      "35/2": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.6596392112523956,
+          "interior": 1.361863298806307,
+          "exterior": 1.4567748338506754
+        },
+        "local_closer": {
+          "interior": 14,
+          "exterior": 15
+        }
+      },
+      "35/3": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.7658504990695316,
+          "interior": 1.467802737465818,
+          "exterior": 1.566234785693372
+        },
+        "local_closer": {
+          "interior": 14,
+          "exterior": 15
+        }
+      },
+      "50/1": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.8722555866010182,
+          "interior": 1.2781639929931112,
+          "exterior": 1.3563043821895775
+        },
+        "local_closer": {
+          "interior": 12,
+          "exterior": 13
+        }
+      },
+      "50/2": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.8932262423034337,
+          "interior": 1.3963977100621554,
+          "exterior": 1.487014313951036
+        },
+        "local_closer": {
+          "interior": 15,
+          "exterior": 15
+        }
+      },
+      "50/3": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 0.9482187965178391,
+          "interior": 1.4387500145960117,
+          "exterior": 1.5372435256913477
+        },
+        "local_closer": {
+          "interior": 15,
+          "exterior": 15
+        }
+      },
+      "70/1": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 1.3279320915676565,
+          "interior": 1.6005453171618818,
+          "exterior": 1.578961546720874
+        },
+        "local_closer": {
+          "interior": 12,
+          "exterior": 12
+        }
+      },
+      "70/2": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 1.3867749387528367,
+          "interior": 1.7150423613805346,
+          "exterior": 1.6858736588218048
+        },
+        "local_closer": {
+          "interior": 12,
+          "exterior": 12
+        }
+      },
+      "70/3": {
+        "events": 17,
+        "blocks": 11,
+        "MAE_pp": {
+          "phase_field": 1.3868513845852803,
+          "interior": 1.798803383083127,
+          "exterior": 1.7782037011505416
+        },
+        "local_closer": {
+          "interior": 13,
+          "exterior": 12
+        }
+      }
+    },
+    "early_and_late_family_uncertainty": {
+      "interior": {
+        "rival_minus_local_pp_95": [
+          -0.16199086007638266,
+          0.8329755867001093
+        ],
+        "median_pp": 0.4031989478085673,
+        "fraction_positive": 0.9238
+      },
+      "exterior": {
+        "rival_minus_local_pp_95": [
+          0.0154613079720908,
+          1.0173745129657357
+        ],
+        "median_pp": 0.5785366149181124,
+        "fraction_positive": 0.9782
+      }
+    }
+  },
+  "64": {
+    "cases": [
+      "f111_p70_69",
+      "f113_p24_32",
+      "f116_p44_39",
+      "f124_p12_14",
+      "f127_p54_59",
+      "f134_p26_42",
+      "f141_p35_32",
+      "f147_p99_102",
+      "f157_p56_53",
+      "f165_p22_17"
+    ],
+    "blocks": 10,
+    "optical": {
+      "35/1": {
+        "events": 9,
+        "blocks": 9,
+        "MAE_pp": {
+          "phase_field": 0.7740254878539067,
+          "interior": 3.228907914221283,
+          "exterior": 3.4728502666593397
+        },
+        "local_closer": {
+          "interior": 9,
+          "exterior": 9
+        }
+      },
+      "35/2": {
+        "events": 9,
+        "blocks": 9,
+        "MAE_pp": {
+          "phase_field": 1.006769782149581,
+          "interior": 3.4252384921114487,
+          "exterior": 3.7022649466863506
+        },
+        "local_closer": {
+          "interior": 9,
+          "exterior": 9
+        }
+      },
+      "35/3": {
+        "events": 9,
+        "blocks": 9,
+        "MAE_pp": {
+          "phase_field": 1.1027443282528078,
+          "interior": 3.5242032779238457,
+          "exterior": 3.8059581945637992
+        },
+        "local_closer": {
+          "interior": 9,
+          "exterior": 9
+        }
+      },
+      "50/1": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.0157787157670808,
+          "interior": 3.4824305866547354,
+          "exterior": 3.5295786840465575
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      },
+      "50/2": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.1340005689672739,
+          "interior": 3.607450049877051,
+          "exterior": 3.675687123287478
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      },
+      "50/3": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.1631179524890793,
+          "interior": 3.63180339677276,
+          "exterior": 3.7333739153280505
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      },
+      "70/1": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.3015693187558164,
+          "interior": 3.7628340162387843,
+          "exterior": 3.740595194527576
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      },
+      "70/2": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.2947601969840108,
+          "interior": 3.9250895185984236,
+          "exterior": 3.9330145573713144
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      },
+      "70/3": {
+        "events": 10,
+        "blocks": 10,
+        "MAE_pp": {
+          "phase_field": 1.3257151475258224,
+          "interior": 4.010406206184198,
+          "exterior": 4.018112077743402
+        },
+        "local_closer": {
+          "interior": 10,
+          "exterior": 10
+        }
+      }
+    },
+    "early_and_late_family_uncertainty": {
+      "interior": {
+        "rival_minus_local_pp_95": [
+          -0.18661367755179759,
+          2.9931276083952607
+        ],
+        "median_pp": 2.015093744558835,
+        "fraction_positive": 0.96
+      },
+      "exterior": {
+        "rival_minus_local_pp_95": [
+          0.41893299619362345,
+          3.4122863438334625
+        ],
+        "median_pp": 2.4359764495987672,
+        "fraction_positive": 0.987
+      }
+    }
+  }
+}

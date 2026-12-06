@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Cite this version when using the model and analysis. Cite the article and Video S1 by Murphy et al. when using the underlying observations."
+title: "Code and derived data for predicting junction relaxation from separate-hole growth in a terraced block copolymer film"
+type: software
+authors:
+  - family-names: Alzanki
+    given-names: Ayas
+    orcid: "https://orcid.org/0009-0004-3121-3778"
+version: "v008"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24892533"
+repository-code: "https://github.com/AJayQ8/terrace-hole-relaxation"
+references:
+  - type: data
+    title: "Video S1 for Spatiotemporal Mapping of Hole Nucleation and Growth during Block Copolymer Terracing with High-Speed Atomic Force Microscopy"
+    authors:
+      - family-names: Murphy
+        given-names: Julia G.
+      - family-names: Raybin
+        given-names: Jonathan G.
+      - family-names: Ansay
+        given-names: Genevieve E.
+      - family-names: Sibener
+        given-names: Steven J.
+    doi: 10.1021/acsnano.2c11672.s002

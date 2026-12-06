@@ -1,0 +1,28 @@
+{
+  "source": "Murphy terracing research directory",
+  "sha256": {
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/inventory.json": "86053fcb0741d60369374711f992cbccd91d492e3bde9f481092ed0bc8b7aba4",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/scores.json": "47acecab8b6ff5b2086bbeb354334e2d053ea0d260dc3225f56a6a9e1fa91053",
+    "results/longitudinal_rounding/dents_and_elongation/berger_comparison/scores.json": "4723ff9de21d1569dbec0aa851d62f160fc6f57ed1dadeb212b512deb51f1244",
+    "results/longitudinal_rounding/tracks_50.json": "cee11b86d7529aff0c708b6432579974ce6fb856f946a12dbf22a76dca415e4f",
+    "data/masks/murphy_red_overlays.npz": "0c55c7e714b3e5cdf6a4e855a58d1d47ac7cc991a6e599234e573acb96266a2f",
+    "results/longitudinal_rounding/masks_50/f92_p40_31.npz": "d91f77a0ef9a23b2d6a7b8a85f86e67a52c520ab6a00ea8494122970e7cd7d78",
+    "results/longitudinal_rounding/dents_and_elongation/berger_comparison/size_scaling/histories.csv": "85f78f216160747731ffa1eabb3bedf84e0bab74f8f6c688defa07521a935676",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/cases_c5a65e375c31d32a/f108_p63_64.json": "eea350914501c8f8572f31c3b33ed622ada2c839b9918afee29a8cab711178cf",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/cases_c5a65e375c31d32a/f220_p34_39.json": "53084602a5bae86b6047f02cb525d189d788afd7b5b51912c58791c421234e68",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/cases_c5a65e375c31d32a/f41_p19_15.json": "9d0e71ce0cedc66fd0ab4c4383d8c4948f587a5431db9f47005006197d555d3b",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/cases_c5a65e375c31d32a/f96_p24_35.json": "dc8eb090014160089836265ee63c82fcaf44026bb863ff79881dec5c4524903e",
+    "results/longitudinal_rounding/dents_and_elongation/before_next_contact/cases_c5a65e375c31d32a/f96_p53_46.json": "e3db0e6346f2155f89bdb6836e7c6cee6e2a90f72f2be6528400d4c5451906c8",
+    "results/longitudinal_rounding/dents_and_elongation/berger_comparison/two_stage_uncertainty.json": "401ad2aaeaaa127f49ccf29c56737448fdd3a4c4d3be2e0ad09bcf5d36214175",
+    "results/longitudinal_rounding/dents_and_elongation/berger_comparison/fixed_time_uncertainty.json": "2e187bbf33c9ee5f8a2954c1700b4f5d18eb4b913cf8620cdda40a44700346e4",
+    "results/longitudinal_rounding/dents_and_elongation/berger_comparison/size_scaling/scores.json": "06f52d3c9e79b636ec77fe6aa068f7cea6373d7bcadb19847e072f752454253c",
+    "results/longitudinal_rounding/junction_dents/rounding_physics/independent_sites/calibration.json": "88340cf241946d65e21483063f56280751fd63c3e6cef3cce6c1776e0f1b1320",
+    "results/longitudinal_rounding/junction_dents/rounding_physics/independent_sites/scores.json": "4e71acfe837fa6df0ba976c99a6c65ee432967040573f16e59faec11c83317b8",
+    "results/longitudinal_rounding/junction_dents/rounding_physics/independent_sites/local_supply/merger_transfer/scores.json": "4e6df6f5deec2e25897c2b7ed12630f7db5c9b8b0290821084a7e19dd47495a5",
+    "results/longitudinal_rounding/later_separate_rates/early_lock.json": "c37511adc6b544da580312f109e2f06a4ecb150df53fecf9db9f6f10537f7593",
+    "results/longitudinal_rounding/dents_and_elongation/grim_timing/unchanged_rate.json": "4e69e985a43c801c2f9631c5254f6f1bbb15f3bc8d7e84664b158f155ea8f83a",
+    "results/longitudinal_rounding/dents_and_elongation/scores.json": "77001a0029a5c91d2a66c43498f2a1bc673363c07370411a777ca0d751361db2",
+    "results/longitudinal_rounding/dents_and_elongation/kim_2011/summary.json": "01ae3afc673d97b5e52e561e05b9e31f927a5e17bfdeb36714aacad3f6d70046",
+    "results/longitudinal_rounding/dents_and_elongation/kim_2011/shared_rate/scores.json": "7b0c4534ce9c6c4c43d84695a774ad934bcb30086bf2b17483e82a671a4fc2ca"
+  }
+}
